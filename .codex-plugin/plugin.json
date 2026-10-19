@@ -28,6 +28,7 @@
     "scribe",
     "summarizer",
     "translator",
+    "decisions",
     "mcp",
     "zoom-mcp",
     "tasks",

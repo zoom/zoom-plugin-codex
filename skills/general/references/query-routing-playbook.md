@@ -23,6 +23,7 @@ Convert a complex developer query into:
 | Need lower-latency event stream | `zoom-websockets` | Persistent real-time event transport |
 | Live audio/video/transcript stream ingestion | `zoom-rtms` | Real-time media and transcript pipeline |
 | App runs inside Zoom client | `zoom-apps-sdk` | In-client app model and APIs |
+| Typed probabilities, fixed classifications, ordered scores, or image comparison | `decisions` | Closed-set AI Services decision with probability output |
 
 ## Sequencing
 

@@ -12,6 +12,7 @@ All notable changes to this plugin are documented in this file.
 
 ## Unreleased
 
+- added the Zoom AI Services Decisions skill for predicates, constrained choices, ordered scoring, image comparison, probability handling, and production authentication
 - added Zoom AI Services Scribe Live Mode guidance, WebSocket examples, routing, limits, and troubleshooting
 - moved the production Marketplace helper MCP connection to `marketplacehelper.asdc.cc`
 

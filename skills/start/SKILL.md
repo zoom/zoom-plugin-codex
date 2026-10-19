@@ -23,6 +23,7 @@ Use this as the default entry skill for the plugin.
 | Set up OAuth, tokens, scopes, or app credentials | [setup-zoom-oauth](../setup-zoom-oauth/SKILL.md) |
 | Embed or customize a Zoom meeting flow | [build-zoom-meeting-app](../build-zoom-meeting-app/SKILL.md) |
 | Build a bot, recorder, or real-time meeting processor | [build-zoom-bot](../build-zoom-bot/SKILL.md) |
+| Classify, score, route, or compare with probabilities | [decisions](../decisions/SKILL.md) |
 | Debug a broken integration | [debug-zoom](../debug-zoom/SKILL.md) |
 
 ## Supporting Zoom References
@@ -36,6 +37,7 @@ Use these only after selecting the workflow:
 - [webhooks](../webhooks/SKILL.md)
 - [websockets](../websockets/SKILL.md)
 - [oauth](../oauth/SKILL.md)
+- [decisions](../decisions/SKILL.md)
 - [Marketplace app management](../rest-api/references/marketplace-apps.md)
 
 ## Operating Rules

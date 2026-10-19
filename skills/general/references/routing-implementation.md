@@ -26,6 +26,7 @@ export type SkillId =
   | 'scribe'
   | 'summarizer'
   | 'translator'
+  | 'decisions'
   | 'zoom-rtms'
   | 'build-zoom-team-chat-app'
   | 'build-zoom-contact-center-app'
@@ -57,6 +58,7 @@ interface Signals {
   scribe: boolean;
   summarizer: boolean;
   translator: boolean;
+  decisions: boolean;
   oauth: boolean;
   rtms: boolean;
   teamChat: boolean;
@@ -93,6 +95,7 @@ export function detectSignals(rawQuery: string): Signals {
     scribe: hasAny(q, ['scribe', 'transcribe file', 'transcribe recording', 'batch transcription', 'aiservices/scribe']),
     summarizer: hasAny(q, ['summarizer', 'summarize transcript', 'meeting recap api', 'action items', 'aiservices/summarizer']),
     translator: hasAny(q, ['translator', 'translate text', 'batch translation', 'target_languages', 'aiservices/translator']),
+    decisions: hasAny(q, ['zoom decisions', 'decisions api', 'decision probability', 'predicate classification', 'boolean choice', 'compare two images', 'ordered score', 'zoom-decisions-standard', 'zoom-decisions-pro']),
     oauth: hasAny(q, ['oauth', 'pkce', 'authorization code', 'account_credentials', 'token refresh']),
     rtms: hasAny(q, ['rtms', 'real-time media streams', 'live transcript stream', 'audio stream']),
     teamChat: hasAny(q, ['team chat', 'chatbot', 'chat card', 'chat message']),
@@ -118,6 +121,7 @@ function pickPrimarySkill(s: Signals): SkillId {
   if (s.contactCenter) return 'build-zoom-contact-center-app';
   if (s.zoomApps) return 'zoom-apps-sdk';
   if (s.rtms) return 'zoom-rtms';
+  if (s.decisions) return 'decisions';
   if (s.summarizer) return 'summarizer';
   if (s.translator) return 'translator';
   if (s.scribe) return 'scribe';
@@ -154,8 +158,10 @@ function buildChain(primary: SkillId, s: Signals): SkillId[] {
   if (primary === 'translator' && s.scribe) chain.add('scribe');
   if (primary === 'translator' && s.summarizer) chain.add('summarizer');
   if (primary === 'summarizer' && s.translator) chain.add('translator');
+  if (primary === 'decisions' && s.scribe) chain.add('scribe');
+  if (primary === 'decisions' && s.summarizer) chain.add('summarizer');
 
-  if (s.scribe || s.summarizer || s.translator) {
+  if (s.scribe || s.summarizer || s.translator || s.decisions) {
     chain.add('build-zoom-rest-api-app');
   }
 

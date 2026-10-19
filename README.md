@@ -26,6 +26,7 @@ Use `Zoom` when you want Codex to:
 - pull meeting context into coding, documentation, or follow-up workflows
 - route Zoom MCP requests to the correct hosted product server
 - choose the right Zoom product surface for an integration
+- use AI Services Decisions for typed probabilities, constrained classification, ordered scoring, and image comparison
 - build Zoom REST API, SDK, webhook, WebSocket, bot, and automation workflows
 - debug Zoom auth, event delivery, SDK, and API issues
 
@@ -185,6 +186,7 @@ Codex can invoke skills implicitly from task descriptions, or explicitly by ment
 | [`scribe`](skills/scribe/SKILL.md) | Build AI Services transcription pipelines for uploaded or stored media |
 | [`summarizer`](skills/summarizer/SKILL.md) | Build AI Services transcript recap, summary, and action item workflows |
 | [`translator`](skills/translator/SKILL.md) | Build AI Services text translation and localization workflows |
+| [`decisions`](skills/decisions/SKILL.md) | Build AI Services predicate, choice, score, and image-comparison workflows with probabilities |
 | [`build-zoom-team-chat-app`](skills/team-chat/SKILL.md) | Build Team Chat user or chatbot integrations |
 | [`build-zoom-phone-integration`](skills/phone/SKILL.md) | Build Zoom Phone integrations around Smart Embed, APIs, and events |
 | [`build-zoom-contact-center-app`](skills/contact-center/SKILL.md) | Build Contact Center app, web, or native integrations |
@@ -206,6 +208,7 @@ The plugin keeps the Zoom product-specific reference library under `skills/`. Th
 - [`skills/scribe/`](skills/scribe/)
 - [`skills/summarizer/`](skills/summarizer/)
 - [`skills/translator/`](skills/translator/)
+- [`skills/decisions/`](skills/decisions/)
 
 ## Example Prompts
 
@@ -231,4 +234,8 @@ Run /plan-zoom-product for an internal meeting assistant that needs summaries, a
 
 ```text
 Use $summarizer and $translator to turn a transcript into action items and localized follow-up notes.
+```
+
+```text
+Use $decisions to classify support tickets by queue and urgency, and return the probabilities behind each answer.
 ```
