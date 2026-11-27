@@ -25,12 +25,12 @@ Use this skill when the user already built something and it is failing.
 
 ## Reference Routing
 
-- [oauth](../oauth/SKILL.md)
-- [rest-api](../rest-api/SKILL.md)
-- [webhooks](../webhooks/SKILL.md)
-- [meeting-sdk](../meeting-sdk/SKILL.md)
-- [video-sdk](../video-sdk/SKILL.md)
-- [rtms](../rtms/SKILL.md)
+- [oauth](https://github.com/zoom/skills/blob/main/skills/oauth/SKILL.md)
+- [rest-api](https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md)
+- [webhooks](https://github.com/zoom/skills/blob/main/skills/webhooks/SKILL.md)
+- [meeting-sdk](https://github.com/zoom/skills/blob/main/skills/meeting-sdk/SKILL.md)
+- [video-sdk](https://github.com/zoom/skills/blob/main/skills/video-sdk/SKILL.md)
+- [rtms](https://github.com/zoom/skills/blob/main/skills/rtms/SKILL.md)
 
 ## Output
 

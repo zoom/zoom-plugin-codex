@@ -30,10 +30,10 @@ Before editing:
 
 ## Commands
 
-1. Read `skills/rest-api/assets/marketplace-apps/marketplace-manifest-template-index.json`, then select the narrowest scenario from `skills/rest-api/references/marketplace-app-templates.md`.
+1. Read `https://github.com/zoom/skills/blob/main/skills/rest-api/assets/marketplace-apps/marketplace-manifest-template-index.json`, then select the narrowest scenario from `https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-app-templates.md`.
 2. Verify `app_type`, `usage`, `unsupported_app_types`, and `supports_manifest_update`; matching scopes alone is not enough.
 3. For a new app, replace all sample names, URLs, domains, contacts, command names, and account-specific values, then reduce scopes to the exact operations.
-4. For an existing General App, follow `skills/rest-api/references/marketplace-manifest-update-workflow.md`: export by exact `app_id`, preserve the complete manifest, apply the requested changes, validate with `app_id`, replace with `PUT`, and export again.
+4. For an existing General App, follow `https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-manifest-update-workflow.md`: export by exact `app_id`, preserve the complete manifest, apply the requested changes, validate with `app_id`, replace with `PUT`, and export again.
 5. Treat HTTP `200` with `ok: false` as a validation failure. Never call `PUT` after failed validation.
 6. Create new General Apps through `/v2/marketplace/apps`; use `/v2/accounts/{accountId}/marketplace/apps` for native S2S and Meeting SDK creates when authorized.
 7. Complete post-create WebSocket delivery, webhook, RTMS, or product feature setup that the public schema does not reliably encode.

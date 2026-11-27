@@ -38,4 +38,4 @@ Choose between Zoom REST API, Webhooks, WebSockets, Meeting SDK, Video SDK, Zoom
 - [start](../start/SKILL.md)
 - [setup-zoom-marketplace-app](../setup-zoom-marketplace-app/SKILL.md)
 - [choose-zoom-approach](../choose-zoom-approach/SKILL.md)
-- [decisions](../decisions/SKILL.md)
+- [decisions](https://github.com/zoom/skills/blob/main/skills/decisions/SKILL.md)

@@ -63,10 +63,10 @@ production.
 
 ## References
 
-- Marketplace app management: [../rest-api/references/marketplace-apps.md](../rest-api/references/marketplace-apps.md)
-- Template selector: [../rest-api/references/marketplace-app-templates.md](../rest-api/references/marketplace-app-templates.md)
-- Template index: [../rest-api/assets/marketplace-apps/marketplace-manifest-template-index.json](../rest-api/assets/marketplace-apps/marketplace-manifest-template-index.json)
-- General App update workflow: [../rest-api/references/marketplace-manifest-update-workflow.md](../rest-api/references/marketplace-manifest-update-workflow.md)
-- Zoom MCP server catalog: [../zoom-mcp/SKILL.md](../zoom-mcp/SKILL.md)
-- OAuth: [../oauth/SKILL.md](../oauth/SKILL.md)
-- REST API: [../rest-api/SKILL.md](../rest-api/SKILL.md)
+- Marketplace app management: [https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-apps.md](https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-apps.md)
+- Template selector: [https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-app-templates.md](https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-app-templates.md)
+- Template index: [https://github.com/zoom/skills/blob/main/skills/rest-api/assets/marketplace-apps/marketplace-manifest-template-index.json](https://github.com/zoom/skills/blob/main/skills/rest-api/assets/marketplace-apps/marketplace-manifest-template-index.json)
+- General App update workflow: [https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-manifest-update-workflow.md](https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-manifest-update-workflow.md)
+- Zoom MCP server catalog: [https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md)
+- OAuth: [https://github.com/zoom/skills/blob/main/skills/oauth/SKILL.md](https://github.com/zoom/skills/blob/main/skills/oauth/SKILL.md)
+- REST API: [https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md](https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md)

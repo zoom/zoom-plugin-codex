@@ -26,12 +26,12 @@ Use this skill for embedded meeting experiences and meeting lifecycle implementa
 
 ## Primary References
 
-- [meeting-sdk](../meeting-sdk/SKILL.md)
+- [meeting-sdk](https://github.com/zoom/skills/blob/main/skills/meeting-sdk/SKILL.md)
 - [setup-zoom-marketplace-app](../setup-zoom-marketplace-app/SKILL.md)
-- [rest-api](../rest-api/SKILL.md)
-- [webhooks](../webhooks/SKILL.md)
-- [rtms](../rtms/SKILL.md)
-- [video-sdk](../video-sdk/SKILL.md)
+- [rest-api](https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md)
+- [webhooks](https://github.com/zoom/skills/blob/main/skills/webhooks/SKILL.md)
+- [rtms](https://github.com/zoom/skills/blob/main/skills/rtms/SKILL.md)
+- [video-sdk](https://github.com/zoom/skills/blob/main/skills/video-sdk/SKILL.md)
 
 ## Common Mistakes
 

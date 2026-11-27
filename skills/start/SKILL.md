@@ -23,22 +23,22 @@ Use this as the default entry skill for the plugin.
 | Set up OAuth, tokens, scopes, or app credentials | [setup-zoom-oauth](../setup-zoom-oauth/SKILL.md) |
 | Embed or customize a Zoom meeting flow | [build-zoom-meeting-app](../build-zoom-meeting-app/SKILL.md) |
 | Build a bot, recorder, or real-time meeting processor | [build-zoom-bot](../build-zoom-bot/SKILL.md) |
-| Classify, score, route, or compare with probabilities | [decisions](../decisions/SKILL.md) |
+| Classify, score, route, or compare with probabilities | [decisions](https://github.com/zoom/skills/blob/main/skills/decisions/SKILL.md) |
 | Debug a broken integration | [debug-zoom](../debug-zoom/SKILL.md) |
 
 ## Supporting Zoom References
 
 Use these only after selecting the workflow:
 
-- [general](../general/SKILL.md)
-- [rest-api](../rest-api/SKILL.md)
-- [meeting-sdk](../meeting-sdk/SKILL.md)
-- [video-sdk](../video-sdk/SKILL.md)
-- [webhooks](../webhooks/SKILL.md)
-- [websockets](../websockets/SKILL.md)
-- [oauth](../oauth/SKILL.md)
-- [decisions](../decisions/SKILL.md)
-- [Marketplace app management](../rest-api/references/marketplace-apps.md)
+- [general](https://github.com/zoom/skills/blob/main/skills/general/SKILL.md)
+- [rest-api](https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md)
+- [meeting-sdk](https://github.com/zoom/skills/blob/main/skills/meeting-sdk/SKILL.md)
+- [video-sdk](https://github.com/zoom/skills/blob/main/skills/video-sdk/SKILL.md)
+- [webhooks](https://github.com/zoom/skills/blob/main/skills/webhooks/SKILL.md)
+- [websockets](https://github.com/zoom/skills/blob/main/skills/websockets/SKILL.md)
+- [oauth](https://github.com/zoom/skills/blob/main/skills/oauth/SKILL.md)
+- [decisions](https://github.com/zoom/skills/blob/main/skills/decisions/SKILL.md)
+- [Marketplace app management](https://github.com/zoom/skills/blob/main/skills/rest-api/references/marketplace-apps.md)
 
 ## Operating Rules
 

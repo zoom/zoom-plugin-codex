@@ -15,7 +15,7 @@ This repository is packaged as a Codex plugin:
 - branding and screenshot assets: [`assets/`](assets/)
 - local sideload guide: [`sideload.md`](sideload.md)
 
-This plugin contains the Zoom app connector mapping, local developer guidance, commands, skills, reviewer agents, and branding assets.
+This plugin contains the Zoom app connector mapping, commands, workflow skills, reviewer agents, and branding assets. Developer skills are maintained in [zoom/skills](https://github.com/zoom/skills).
 
 ## What Zoom Does In Codex
 
@@ -34,7 +34,7 @@ Use `Zoom` when you want Codex to:
 
 The Zoom app connector can use the official Zoom-hosted MCP surfaces below. All canonical
 endpoints use `mcp.zoom.us`; the detailed tool and scope matrix is in the
-[`zoom-mcp` skill](skills/zoom-mcp/SKILL.md).
+[`zoom-mcp` skill in zoom/skills](https://github.com/zoom/skills/blob/main/skills/zoom-mcp/SKILL.md).
 
 | Server | Endpoint | Use |
 |---|---|---|
@@ -176,39 +176,10 @@ Codex can invoke skills implicitly from task descriptions, or explicitly by ment
 | [`build-zoom-meeting-app`](skills/build-zoom-meeting-app/SKILL.md) | Build an embedded or managed Zoom meeting flow |
 | [`build-zoom-bot`](skills/build-zoom-bot/SKILL.md) | Build bots, recorders, and real-time meeting processors |
 | [`debug-zoom`](skills/debug-zoom/SKILL.md) | Triage a broken Zoom integration and isolate the failing layer |
-| [`zoom-mcp`](skills/zoom-mcp/SKILL.md) | Select the correct Zoom-hosted MCP server, endpoint, tools, and Marketplace template |
-| [`build-zoom-rest-api-app`](skills/rest-api/SKILL.md) | Route into Zoom REST endpoints, scopes, and resource patterns |
-| [`build-zoom-meeting-sdk-app`](skills/meeting-sdk/SKILL.md) | Route into embedded Zoom meeting implementation details |
-| [`build-zoom-video-sdk-app`](skills/video-sdk/SKILL.md) | Route into custom video-session implementation details |
-| [`build-zoom-rtms-app`](skills/rtms/SKILL.md) | Route into Zoom RTMS for live media, transcript, and event-stream workflows |
-| [`setup-zoom-webhooks`](skills/webhooks/SKILL.md) | Set up Zoom webhook subscriptions, signature verification, and handlers |
-| [`setup-zoom-websockets`](skills/websockets/SKILL.md) | Set up Zoom WebSocket event delivery when it fits better than webhooks |
-| [`scribe`](skills/scribe/SKILL.md) | Build AI Services transcription pipelines for uploaded or stored media |
-| [`summarizer`](skills/summarizer/SKILL.md) | Build AI Services transcript recap, summary, and action item workflows |
-| [`translator`](skills/translator/SKILL.md) | Build AI Services text translation and localization workflows |
-| [`decisions`](skills/decisions/SKILL.md) | Build AI Services predicate, choice, score, and image-comparison workflows with probabilities |
-| [`build-zoom-team-chat-app`](skills/team-chat/SKILL.md) | Build Team Chat user or chatbot integrations |
-| [`build-zoom-phone-integration`](skills/phone/SKILL.md) | Build Zoom Phone integrations around Smart Embed, APIs, and events |
-| [`build-zoom-contact-center-app`](skills/contact-center/SKILL.md) | Build Contact Center app, web, or native integrations |
-| [`build-zoom-virtual-agent`](skills/virtual-agent/SKILL.md) | Build Virtual Agent web or mobile wrapper integrations |
 
-## Supporting References
+## Developer Skills
 
-The plugin keeps the Zoom product-specific reference library under `skills/`. These are supporting references, not the primary entry surface:
-
-- [`skills/general/`](skills/general/)
-- [`skills/rest-api/`](skills/rest-api/)
-- [`skills/meeting-sdk/`](skills/meeting-sdk/)
-- [`skills/video-sdk/`](skills/video-sdk/)
-- [`skills/webhooks/`](skills/webhooks/)
-- [`skills/websockets/`](skills/websockets/)
-- [`skills/rtms/`](skills/rtms/)
-- [`skills/oauth/`](skills/oauth/)
-- [`skills/zoom-mcp/`](skills/zoom-mcp/)
-- [`skills/scribe/`](skills/scribe/)
-- [`skills/summarizer/`](skills/summarizer/)
-- [`skills/translator/`](skills/translator/)
-- [`skills/decisions/`](skills/decisions/)
+Developer skills (product references for REST API, SDKs, webhooks, RTMS, Phone, MCP, AI Services, and more) are no longer bundled in this plugin. They are maintained in [zoom/skills](https://github.com/zoom/skills). Commands and workflow skills in this plugin link to their `zoom/skills` counterparts.
 
 ## Example Prompts
 
@@ -232,10 +203,3 @@ Run /debug-zoom-webhook to diagnose why Zoom events reach the endpoint but signa
 Run /plan-zoom-product for an internal meeting assistant that needs summaries, action items, and follow-up docs so we pick the right Zoom surface first.
 ```
 
-```text
-Use $summarizer and $translator to turn a transcript into action items and localized follow-up notes.
-```
-
-```text
-Use $decisions to classify support tickets by queue and urgency, and return the probabilities behind each answer.
-```

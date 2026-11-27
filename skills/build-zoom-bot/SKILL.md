@@ -25,12 +25,12 @@ Use this skill for automation that joins meetings, captures media, or reacts to 
 
 ## Primary References
 
-- [meeting-sdk](../meeting-sdk/SKILL.md)
+- [meeting-sdk](https://github.com/zoom/skills/blob/main/skills/meeting-sdk/SKILL.md)
 - [setup-zoom-marketplace-app](../setup-zoom-marketplace-app/SKILL.md)
-- [rtms](../rtms/SKILL.md)
-- [scribe](../scribe/SKILL.md)
-- [rest-api](../rest-api/SKILL.md)
-- [webhooks](../webhooks/SKILL.md)
+- [rtms](https://github.com/zoom/skills/blob/main/skills/rtms/SKILL.md)
+- [scribe](https://github.com/zoom/skills/blob/main/skills/scribe/SKILL.md)
+- [rest-api](https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md)
+- [webhooks](https://github.com/zoom/skills/blob/main/skills/webhooks/SKILL.md)
 
 ## Common Mistakes
 

@@ -26,10 +26,10 @@ Use this skill when auth is the blocker or when auth choices will shape the enti
 
 ## Primary References
 
-- [oauth](../oauth/SKILL.md)
+- [oauth](https://github.com/zoom/skills/blob/main/skills/oauth/SKILL.md)
 - [setup-zoom-marketplace-app](../setup-zoom-marketplace-app/SKILL.md)
-- [general](../general/SKILL.md)
-- [rest-api](../rest-api/SKILL.md)
+- [general](https://github.com/zoom/skills/blob/main/skills/general/SKILL.md)
+- [rest-api](https://github.com/zoom/skills/blob/main/skills/rest-api/SKILL.md)
 
 ## Common Mistakes
 
